@@ -3,7 +3,15 @@
 Deux skills pour agents IA qui fabriquent des jaquettes de cassettes audio à imprimer, surtout pour des albums de jazz.
 Vous donnez quatre albums, vous obtenez deux PDF : un en français, un en anglais.
 
-Chaque jaquette contient :
+## Installation
+
+Télécharger l'un ou l'autre des skills puis rendez les programmes exécutables (à adapter selon le skill et le dossier) :
+
+```
+chmod +x ~/.claude/skills/jcard-cassette/bin/*
+```
+
+## Chaque jaquette contient
 
 - **à l'extérieur** : la pochette, le titre, l'artiste et l'année ; la tranche avec le logo du label et le numéro du vinyle d'origine ; le rabat avec les morceaux des deux faces ;
 - **à l'intérieur** : les morceaux avec durées et compositeurs, les musiciens, la production, les dates et le lieu d'enregistrement.
