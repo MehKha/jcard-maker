@@ -1,0 +1,377 @@
+{
+  "serie": "exemple",
+  "note": "Exemple complet : la série 6 validée (2026-12-14). 3 jaquettes classiques (Blue Note, Columbia, Riverside) et 1 Impulse!. Images relatives à ce fichier.",
+  "albums": [
+    {
+      "artist": "John Coltrane",
+      "title": "Blue Train",
+      "year": "1958",
+      "impulse": false,
+      "image": "pochettes/bluetrain-carre.jpg",
+      "bg": "#010d15",
+      "fg": "#f2f2f2",
+      "accent": "#b5d128",
+      "titleColor": "#b5d128",
+      "insideInk": "#f2f2f2",
+      "spine": "JOHN COLTRANE   ·   BLUE TRAIN",
+      "spineMark": "blue-note.png",
+      "markScale": 0.93,
+      "catalog": "BLP 1577",
+      "flap": [
+        "Face A — Blue Train · Moment's Notice · Locomotion · I'm Old Fashioned · Lazy Bird",
+        "Face B — Blue Train (faux départ) · Blue Train (prise 7) · Moment's Notice (prise 4) · Lazy Bird (prise 1) · Blue Train (prise 8) · Moment's Notice (prise 5A, incomplète) · Lazy Bird (prise 2)"
+      ],
+      "inside": [
+        {
+          "p": "Composition John Coltrane, sauf indication"
+        },
+        {
+          "p": "Face A"
+        },
+        {
+          "t": "1. Blue Train 10:43"
+        },
+        {
+          "t": "2. Moment's Notice 9:10"
+        },
+        {
+          "t": "3. Locomotion 7:14"
+        },
+        {
+          "t": "4. I'm Old Fashioned — Jerome Kern, Johnny Mercer 7:58"
+        },
+        {
+          "t": "5. Lazy Bird 7:00"
+        },
+        {
+          "p": "Face B"
+        },
+        {
+          "t": "6. Blue Train (faux départ) 0:22"
+        },
+        {
+          "t": "7. Blue Train (prise 7) 7:08"
+        },
+        {
+          "t": "8. Moment's Notice (prise 4) 7:19"
+        },
+        {
+          "t": "9. Lazy Bird (prise 1) 9:21"
+        },
+        {
+          "t": "10. Blue Train (prise 8) 10:28"
+        },
+        {
+          "t": "11. Moment's Notice (prise 5A, incomplète) 5:08"
+        },
+        {
+          "t": "12. Lazy Bird (prise 2) 7:29"
+        },
+        {
+          "h": "Personnel"
+        },
+        {
+          "m": "John Coltrane — saxophone ténor"
+        },
+        {
+          "m": "Lee Morgan — trompette"
+        },
+        {
+          "m": "Curtis Fuller — trombone"
+        },
+        {
+          "m": "Kenny Drew — piano"
+        },
+        {
+          "m": "Paul Chambers — contrebasse"
+        },
+        {
+          "m": "Philly Joe Jones — batterie"
+        },
+        {
+          "h": "Production"
+        },
+        {
+          "m": "Alfred Lion — production"
+        },
+        {
+          "m": "Rudy Van Gelder — prise de son"
+        },
+        {
+          "m": "Reid Miles — conception de la pochette"
+        },
+        {
+          "m": "Francis Wolff — photographie"
+        },
+        {
+          "pb": "Enregistré le 15 septembre 1957 au Van Gelder Studio, Hackensack (New Jersey). Sorti en janvier 1958 chez Blue Note (BLP 1577). Durée : 42:05"
+        },
+        {
+          "h": "Source"
+        },
+        {
+          "p": "Édition Blue Train: The Complete Masters (Blue Note, 2022)."
+        }
+      ],
+      "trim": false
+    },
+    {
+      "artist": "Miles Davis",
+      "title": "'Round About Midnight",
+      "year": "1957",
+      "impulse": false,
+      "image": "pochettes/round-about-midnight-carre.jpg",
+      "bg": "#000000",
+      "fg": "#f9f9f9",
+      "accent": "#aed4e8",
+      "titleColor": "#aed4e8",
+      "insideInk": "#f9f9f9",
+      "spine": "MILES DAVIS   ·   'ROUND ABOUT MIDNIGHT",
+      "spineMark": "columbia-line.png",
+      "markScale": 0.93,
+      "catalog": "CL 949",
+      "flap": [
+        "Face A — 'Round Midnight · Ah-Leu-Cha · All of You",
+        "Face B — Bye Bye Blackbird · Tadd's Delight · Dear Old Stockholm"
+      ],
+      "inside": [
+        {
+          "p": "Face A"
+        },
+        {
+          "t": "1. 'Round Midnight — Thelonious Monk, Bernie Hanighen, Cootie Williams 5:58"
+        },
+        {
+          "t": "2. Ah-Leu-Cha — Charlie Parker 5:53"
+        },
+        {
+          "t": "3. All of You — Cole Porter 7:03"
+        },
+        {
+          "p": "Face B"
+        },
+        {
+          "t": "4. Bye Bye Blackbird — Mort Dixon, Ray Henderson 7:57"
+        },
+        {
+          "t": "5. Tadd's Delight — Tadd Dameron 4:29"
+        },
+        {
+          "t": "6. Dear Old Stockholm — traditionnel, arrangement Stan Getz 7:52"
+        },
+        {
+          "h": "Personnel"
+        },
+        {
+          "m": "Miles Davis — trompette"
+        },
+        {
+          "m": "John Coltrane — saxophone ténor"
+        },
+        {
+          "m": "Red Garland — piano"
+        },
+        {
+          "m": "Paul Chambers — contrebasse"
+        },
+        {
+          "m": "Philly Joe Jones — batterie"
+        },
+        {
+          "h": "Production"
+        },
+        {
+          "m": "George Avakian — production"
+        },
+        {
+          "m": "Frank Laico — prise de son"
+        },
+        {
+          "m": "Marvin Koner — photographie"
+        },
+        {
+          "p": "Enregistré le 26 octobre 1955 (Ah-Leu-Cha) au studio D de Columbia, puis les 5 juin et 10 septembre 1956 au Columbia 30th Street Studio, New York. Sorti en mars 1957 chez Columbia (CL 949). Durée : 39:12"
+        }
+      ],
+      "trim": false
+    },
+    {
+      "artist": "Thelonious Monk",
+      "title": "Thelonious Monk Plays Duke Ellington",
+      "year": "1955",
+      "impulse": false,
+      "image": "pochettes/monk-ellington-carre.jpg",
+      "bg": "#e6bc20",
+      "fg": "#141414",
+      "accent": "#5d225f",
+      "titleColor": "#5d225f",
+      "spine": "THELONIOUS MONK   ·   THELONIOUS MONK PLAYS DUKE ELLINGTON",
+      "spineMark": "riverside.png",
+      "catalog": "RLP 12-201",
+      "flap": [
+        "Face A — It Don't Mean a Thing (If It Ain't Got That Swing) · Sophisticated Lady · I Got It Bad and That Ain't Good · Black and Tan Fantasy",
+        "Face B — Mood Indigo · I Let a Song Go Out of My Heart · Solitude · Caravan"
+      ],
+      "inside": [
+        {
+          "p": "Composition Duke Ellington, sauf indication"
+        },
+        {
+          "p": "Face A"
+        },
+        {
+          "t": "1. It Don't Mean a Thing (If It Ain't Got That Swing) 4:38"
+        },
+        {
+          "t": "2. Sophisticated Lady 4:27"
+        },
+        {
+          "t": "3. I Got It Bad and That Ain't Good 5:52"
+        },
+        {
+          "t": "4. Black and Tan Fantasy — Bubber Miley, Duke Ellington 3:24"
+        },
+        {
+          "p": "Face B"
+        },
+        {
+          "t": "5. Mood Indigo — Duke Ellington, Barney Bigard 3:13"
+        },
+        {
+          "t": "6. I Let a Song Go Out of My Heart 5:40"
+        },
+        {
+          "t": "7. Solitude 3:42"
+        },
+        {
+          "t": "8. Caravan — Juan Tizol, Duke Ellington 5:55"
+        },
+        {
+          "h": "Personnel"
+        },
+        {
+          "m": "Thelonious Monk — piano"
+        },
+        {
+          "m": "Oscar Pettiford — contrebasse"
+        },
+        {
+          "m": "Kenny Clarke — batterie"
+        },
+        {
+          "h": "Production"
+        },
+        {
+          "m": "Orrin Keepnews — production"
+        },
+        {
+          "m": "Rudy Van Gelder — prise de son"
+        },
+        {
+          "m": "Henri Rousseau — peinture de la pochette (Le Repas du lion)"
+        },
+        {
+          "pb": "Enregistré les 21 et 27 juillet 1955 au Van Gelder Studio, Hackensack (New Jersey). Sorti en décembre 1955 chez Riverside (RLP 12-201). Durée : 36:51"
+        }
+      ],
+      "trim": false
+    },
+    {
+      "artist": "Oliver Nelson",
+      "title": "More Blues and the Abstract Truth",
+      "year": "1965",
+      "impulse": true,
+      "image": "pochettes/more-blues.jpg",
+      "bg": "#141414",
+      "fg": "#ffffff",
+      "accent": "#bdbdbd",
+      "spine": "OLIVER NELSON   ·   MORE BLUES AND THE ABSTRACT TRUTH",
+      "catalog": "AS-75",
+      "flap": [
+        "Face A — Blues and the Abstract Truth · Blues O'Mighty · Theme from Mr. Broadway · Midnight Blue",
+        "Face B — The Critic's Choice · One for Bob · Blues for Mr. Broadway · Goin' to Chicago Blues"
+      ],
+      "inside": [
+        {
+          "p": "Composition Oliver Nelson, sauf indication"
+        },
+        {
+          "p": "Face A"
+        },
+        {
+          "t": "1. Blues and the Abstract Truth 5:14"
+        },
+        {
+          "t": "2. Blues O'Mighty — Johnny Hodges 6:48"
+        },
+        {
+          "t": "3. Theme from Mr. Broadway — Dave Brubeck 5:45"
+        },
+        {
+          "t": "4. Midnight Blue — Neal Hefti 4:06"
+        },
+        {
+          "p": "Face B"
+        },
+        {
+          "t": "5. The Critic's Choice 2:21"
+        },
+        {
+          "t": "6. One for Bob 6:07"
+        },
+        {
+          "t": "7. Blues for Mr. Broadway — Dave Brubeck 8:12"
+        },
+        {
+          "t": "8. Goin' to Chicago Blues — Count Basie, Jimmy Rushing 4:37"
+        },
+        {
+          "h": "Personnel"
+        },
+        {
+          "m": "Oliver Nelson — arrangements, direction"
+        },
+        {
+          "m": "Thad Jones — trompette"
+        },
+        {
+          "m": "Danny Moore — trompette (plages 1 et 5)"
+        },
+        {
+          "m": "Phil Woods — saxophone alto"
+        },
+        {
+          "m": "Ben Webster — saxophone ténor (plages 4 et 7)"
+        },
+        {
+          "m": "Phil Bodner — saxophone ténor, cor anglais"
+        },
+        {
+          "m": "Pepper Adams — saxophone baryton"
+        },
+        {
+          "m": "Roger Kellaway — piano"
+        },
+        {
+          "m": "Richard Davis — contrebasse"
+        },
+        {
+          "m": "Grady Tate — batterie"
+        },
+        {
+          "h": "Production"
+        },
+        {
+          "m": "Bob Thiele — production"
+        },
+        {
+          "m": "Rudy Van Gelder — prise de son"
+        },
+        {
+          "p": "Enregistré les 10 et 11 novembre 1964 au Van Gelder Studio, Englewood Cliffs (New Jersey). Sorti en février 1965 chez Impulse! (AS-75). Durée : 43:10"
+        }
+      ],
+      "trim": false
+    }
+  ]
+}
