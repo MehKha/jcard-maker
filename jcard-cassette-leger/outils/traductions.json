@@ -1,0 +1,494 @@
+{
+ "note": "Traductions français → anglais des jaquettes. « exact » : phrases entières (prioritaires). « regles » : remplacements appliqués dans l'ordre (vocabulaire des instruments, rôles…). Ajouter les nouvelles phrases dans « traductions » du fichier de la série plutôt qu'ici.",
+ "exact": {
+  "Enregistré en public le 23 avril 1967 à l'Olatunji Center of African Culture, New York. Sorti le 25 septembre 2001 chez Impulse! Durée : 63:38": "Recorded live on April 23, 1967 at the Olatunji Center of African Culture, New York. Released on September 25, 2001 by Impulse! Length: 63:38",
+  "Enregistré le 11 mai 1956 (Half Nelson : le 26 octobre 1956) au Van Gelder Studio, Hackensack (New Jersey). Sorti en décembre 1959 chez Prestige (PRLP 7166). Durée : 41:59": "Recorded on May 11, 1956 (Half Nelson: October 26, 1956) at Van Gelder Studio, Hackensack (New Jersey). Released in December 1959 by Prestige (PRLP 7166). Length: 41:59",
+  "Enregistré le 20 janvier 1963 aux Atlantic Studios, New York. Sorti en juillet 1963 chez Impulse! (AS-35). Durée : 39:25": "Recorded on January 20, 1963 at Atlantic Studios, New York. Released in July 1963 by Impulse! (AS-35). Length: 39:25",
+  "Enregistré le 23 février 1961 au Van Gelder Studio, Englewood Cliffs (New Jersey). Sorti en août 1961 chez Impulse! (AS-5). Durée : 36:33": "Recorded on February 23, 1961 at Van Gelder Studio, Englewood Cliffs (New Jersey). Released in August 1961 by Impulse! (AS-5). Length: 36:33",
+  "Enregistré le 25 mai 1961 aux studios A & R, New York. Sorti en novembre 1961 chez Atlantic (SD 1373). Durée : 36:50": "Recorded on May 25, 1961 at A & R Studios, New York. Released in November 1961 by Atlantic (SD 1373). Length: 36:50",
+  "Enregistré le 26 janvier 1970 dans le studio de la maison d'Alice Coltrane, Dix Hills (New York). Sorti en septembre 1970 chez Impulse! (AS-9196). Durée : 45:56": "Recorded on January 26, 1970 in Alice Coltrane's home studio, Dix Hills (New York). Released in September 1970 by Impulse! (AS-9196). Length: 45:56",
+  "Enregistré le 26 mai 1958 au Columbia 30th Street Studio, New York. Sorti le 13 décembre 2024 chez Analogue Productions (APJ 172). Durée : 32:10": "Recorded on May 26, 1958 at Columbia 30th Street Studio, New York. Released on December 13, 2024 by Analogue Productions (APJ 172). Length: 32:10",
+  "Enregistré le 26 septembre 1962 au Van Gelder Studio, Englewood Cliffs (New Jersey). Sorti en janvier 1963 chez Impulse! (AS-30). Durée : 34:42": "Recorded on September 26, 1962 at Van Gelder Studio, Englewood Cliffs (New Jersey). Released in January 1963 by Impulse! (AS-30). Length: 34:42",
+  "Enregistré le 30 juillet 1963. Sorti en 1964 chez Impulse! (AS-60). Durée : 50:33": "Recorded on July 30, 1963. Released in 1964 by Impulse! (AS-60). Length: 50:33",
+  "Enregistré le 30 octobre 1958 au Van Gelder Studio, Hackensack (New Jersey). Sorti fin 1958 chez Blue Note (BLP 4003). Durée : 40:16": "Recorded on October 30, 1958 at Van Gelder Studio, Hackensack (New Jersey). Released in late 1958 by Blue Note (BLP 4003). Length: 40:16",
+  "Enregistré le 4 février 1959 aux studios Atlantic, New York. Sorti en mars 1960 chez Atlantic (1305). Durée : 38:49": "Recorded on February 4, 1959 at Atlantic Studios, New York. Released in March 1960 by Atlantic (1305). Length: 38:49",
+  "Enregistré le 9 décembre 1964 au Van Gelder Studio, Englewood Cliffs (New Jersey). Sorti en janvier 1965 chez Impulse! (AS-77). Durée : 33:31": "Recorded on December 9, 1964 at Van Gelder Studio, Englewood Cliffs (New Jersey). Released in January 1965 by Impulse! (AS-77). Length: 33:31",
+  "Enregistré le 9 mars 1958 au Van Gelder Studio, Hackensack (New Jersey). Sorti en août 1958 chez Blue Note (BLP 1595). Durée : 38:44": "Recorded on March 9, 1958 at Van Gelder Studio, Hackensack (New Jersey). Released in August 1958 by Blue Note (BLP 1595). Length: 38:44",
+  "Enregistré les 11 avril, 19, 20 et 29 juin 1962 au Van Gelder Studio, Englewood Cliffs (New Jersey). Sorti en juillet 1962 chez Impulse! (AS-21). Durée : 39:55": "Recorded on April 11 and June 19, 20 and 29, 1962 at Van Gelder Studio, Englewood Cliffs (New Jersey). Released in July 1962 by Impulse! (AS-21). Length: 39:55",
+  "Enregistré les 13 et 14 juin 1961 au Van Gelder Studio, Englewood Cliffs (New Jersey). Sorti le 1er septembre 1961 chez Impulse! (AS-7). Durée : 38:00": "Recorded on June 13 and 14, 1961 at Van Gelder Studio, Englewood Cliffs (New Jersey). Released on September 1, 1961 by Impulse! (AS-7). Length: 38:00",
+  "Enregistré les 2 mars et 22 avril 1959 au Columbia 30th Street Studio, New York. Sorti le 17 août 1959 chez Columbia (CS 8163). Durée : 45:34": "Recorded on March 2 and April 22, 1959 at Columbia 30th Street Studio, New York. Released on August 17, 1959 by Columbia (CS 8163). Length: 45:34",
+  "Enregistré les 21 et 22 octobre 1959 au Fugazi Hall, San Francisco, sans public. Sorti en 1959 chez Riverside (RLP 12-312). Durée : 40:25": "Recorded on October 21 and 22, 1959 at Fugazi Hall, San Francisco, without an audience. Released in 1959 by Riverside (RLP 12-312). Length: 40:25",
+  "Enregistré les 27 janvier, 21 février et 13 mars 1961 aux Bell Sound Studios, New York. Sorti à l'automne 1962 chez Riverside (RLP 433). Durée : 40:25": "Recorded on January 27, February 21 and March 13, 1961 at Bell Sound Studios, New York. Released in fall 1962 by Riverside (RLP 433). Length: 40:25",
+  "Enregistré les 8 et 11 mars et le 2 mai 1963 au Van Gelder Studio (Englewood Cliffs) et aux Capitol Studios (New York). Sorti en juillet 1964 chez Impulse! (AS-38). Durée : 36:32": "Recorded on March 8 and 11 and May 2, 1963 at Van Gelder Studio (Englewood Cliffs) and Capitol Studios (New York). Released in July 1964 by Impulse! (AS-38). Length: 36:32",
+  "Featuring Scott LaFaro. Enregistré le 25 juin 1961 au Village Vanguard, New York. Sorti en octobre 1961 chez Riverside (RLP-376). Durée : 42:03": "Featuring Scott LaFaro. Recorded on June 25, 1961 at the Village Vanguard, New York. Released in October 1961 by Riverside (RLP-376). Length: 42:03",
+  "Fichier 24 bits / 96 kHz du remaster Verve (Verve Reissues, 2017).": "24-bit / 96 kHz file of the Verve remaster (Verve Reissues, 2017).",
+  "Fichier DSD de l'édition Analogue Productions : SACD hybride CAPJ 172 SA, mastérisé en DSD par Matthew Lutthans (The Mastering Lab) à partir d'une nouvelle bande stéréo tirée des bandes 3 pistes de 1958.": "DSD file of the Analogue Productions edition: hybrid SACD CAPJ 172 SA, mastered direct to DSD by Matthew Lutthans (The Mastering Lab) from a new stereo tape made from the 1958 3-track session tapes.",
+  "Fichier DSD de l'édition Analogue Productions : SACD hybride CAPJ 9376 SA (2002), mastérisé par Doug Sax à The Mastering Lab.": "DSD file of the Analogue Productions edition: hybrid SACD CAPJ 9376 SA (2002), mastered by Doug Sax at The Mastering Lab.",
+  "Fichier DSD de l'édition Analogue Productions : SACD hybride CBNJ 81595 SA (2009), mastérisé par Kevin Gray et Steve Hoffman à partir de la bande maîtresse originale.": "DSD file of the Analogue Productions edition: hybrid SACD CBNJ 81595 SA (2009), mastered by Kevin Gray and Steve Hoffman from the original master tape.",
+  "Fichier DSD de l'édition Analogue Productions : SACD hybride CIPJ 30 SA (2011), mastérisé par Kevin Gray chez AcousTech Mastering.": "DSD file of the Analogue Productions edition: hybrid SACD CIPJ 30 SA (2011), mastered by Kevin Gray at AcousTech Mastering.",
+  "Fichier DSD de l'édition Analogue Productions : SACD hybride CIPJ 35 SA (2011), mastérisé par Kevin Gray.": "DSD file of the Analogue Productions edition: hybrid SACD CIPJ 35 SA (2011), mastered by Kevin Gray.",
+  "Fichier DSD de l'édition Analogue Productions : SACD hybride CIPJ 38 SA, mastérisé par Kevin Gray.": "DSD file of the Analogue Productions edition: hybrid SACD CIPJ 38 SA, mastered by Kevin Gray.",
+  "Fichier DSD de l'édition Analogue Productions : SACD hybride CIPJ 5 SA, mastérisé par Kevin Gray.": "DSD file of the Analogue Productions edition: hybrid SACD CIPJ 5 SA, mastered by Kevin Gray.",
+  "Fichier DSD de l'édition Analogue Productions : SACD hybride CIPJ 77 SA (2010), mastérisé par Kevin Gray chez AcousTech Mastering (Californie), avec la copie non égalisée faite par Rudy Van Gelder en 1965 pour la gravure anglaise, conservée par EMI à Abbey Road (Londres).": "DSD file of the Analogue Productions edition: hybrid SACD CIPJ 77 SA (2010), mastered by Kevin Gray at AcousTech Mastering (California), using the unequalized copy made by Rudy Van Gelder in 1965 for the UK cut, kept by EMI at Abbey Road (London).",
+  "Première édition en CD (Atlantic).": "First CD edition (Atlantic).",
+  "CD Impulse!": "Impulse! CD",
+  "Enregistré le 15 septembre 1957 au Van Gelder Studio, Hackensack (New Jersey). Sorti en janvier 1958 chez Blue Note (BLP 1577). Durée : 42:05": "Recorded on September 15, 1957 at Van Gelder Studio, Hackensack (New Jersey). Released in January 1958 by Blue Note (BLP 1577). Length: 42:05",
+  "Enregistré le 26 octobre 1955 (Ah-Leu-Cha) au studio D de Columbia, puis les 5 juin et 10 septembre 1956 au Columbia 30th Street Studio, New York. Sorti en mars 1957 chez Columbia (CL 949). Durée : 39:12": "Recorded on October 26, 1955 (Ah-Leu-Cha) at Columbia Studio D, then on June 5 and September 10, 1956 at Columbia 30th Street Studio, New York. Released in March 1957 by Columbia (CL 949). Length: 39:12",
+  "Enregistré les 21 et 27 juillet 1955 au Van Gelder Studio, Hackensack (New Jersey). Sorti en décembre 1955 chez Riverside (RLP 12-201). Durée : 36:51": "Recorded on July 21 and 27, 1955 at Van Gelder Studio, Hackensack (New Jersey). Released in December 1955 by Riverside (RLP 12-201). Length: 36:51",
+  "Enregistré les 10 et 11 novembre 1964 au Van Gelder Studio, Englewood Cliffs (New Jersey). Sorti en février 1965 chez Impulse! (AS-75). Durée : 43:10": "Recorded on November 10 and 11, 1964 at Van Gelder Studio, Englewood Cliffs (New Jersey). Released in February 1965 by Impulse! (AS-75). Length: 43:10",
+  "Enregistré du 24 au 26 janvier 1972 aux studios A & R, New York. Sorti en 1972 chez Impulse! (AS-9222). Durée : 37:24": "Recorded on January 24–26, 1972 at A & R Studios, New York. Released in 1972 by Impulse! (AS-9222). Length: 37:24",
+  "Édition Blue Train: The Complete Masters (Blue Note, 2022).": "Blue Train: The Complete Masters edition (Blue Note, 2022).",
+  "Enregistré le 4 février 1959 aux studios Atlantic, New York. Sorti en mars 1960 chez Atlantic (SD 1305). Durée : 38:49": "Recorded on February 4, 1959 at Atlantic Studios, New York. Released in March 1960 by Atlantic (SD 1305). Length: 38:49",
+  "Fichier DSD de l'édition Analogue Productions : SACD hybride CAPA 001 SA (2023), série Atlantic 75, mastérisé par Kevin Gray chez Cohearent Audio directement de la bande analogique originale en DSD.": "DSD file of the Analogue Productions edition: hybrid SACD CAPA 001 SA (2023), Atlantic 75 Series, mastered by Kevin Gray at Cohearent Audio directly from the original analog tape to DSD."
+ },
+ "regles": [
+  [
+   "trombone à pistons",
+   "valve trombone"
+  ],
+  [
+   "trombone basse",
+   "bass trombone"
+  ],
+  [
+   "cor d'harmonie",
+   "French horn"
+  ],
+  [
+   "clarinette basse",
+   "bass clarinet"
+  ],
+  [
+   "hautbois",
+   "oboe"
+  ],
+  [
+   "basson",
+   "bassoon"
+  ],
+  [
+   "saxophone basse",
+   "bass saxophone"
+  ],
+  [
+   "orgue Hammond",
+   "Hammond organ"
+  ],
+  [
+   "célesta",
+   "celesta"
+  ],
+  [
+   "clavecin",
+   "harpsichord"
+  ],
+  [
+   "synthétiseur",
+   "synthesizer"
+  ],
+  [
+   "claviers",
+   "keyboards"
+  ],
+  [
+   "guitare électrique",
+   "electric guitar"
+  ],
+  [
+   "guitare acoustique",
+   "acoustic guitar"
+  ],
+  [
+   "violon alto",
+   "viola"
+  ],
+  [
+   "— cordes",
+   "— strings"
+  ],
+  [
+   "(cordes",
+   "(strings"
+  ],
+  [
+   "flûte à bec",
+   "recorder"
+  ],
+  [
+   "tambourin",
+   "tambourine"
+  ],
+  [
+   "— cloche ",
+   "— cowbell "
+  ],
+  [
+   "accordéon",
+   "accordion"
+  ],
+  [
+   "illustration de la pochette",
+   "cover illustration"
+  ],
+  [
+   "faux départ",
+   "false start"
+  ],
+  [
+   "incomplète",
+   "incomplete"
+  ],
+  [
+   "traditionnel, arrangement Stan Getz",
+   "traditional, arranged by Stan Getz"
+  ],
+  [
+   "peinture de la pochette (Le Repas du lion)",
+   "cover painting (The Repast of the Lion)"
+  ],
+  [
+   "paroles de ",
+   "lyrics by "
+  ],
+  [
+   "cor anglais",
+   "English horn"
+  ],
+  [
+   "Cuivres et anches",
+   "Brass and reeds"
+  ],
+  [
+   "Cordes",
+   "Strings"
+  ],
+  [
+   "flûte de bambou",
+   "bamboo flute"
+  ],
+  [
+   "piano électrique",
+   "electric piano"
+  ],
+  [
+   "basse électrique",
+   "electric bass"
+  ],
+  [
+   "guitare (plages",
+   "guitar (tracks"
+  ],
+  [
+   "récitant",
+   "narrator"
+  ],
+  [
+   "chœurs",
+   "backing vocals"
+  ],
+  [
+   "bugle",
+   "flugelhorn"
+  ],
+  [
+   "co-arrangement",
+   "co-arranger"
+  ],
+  [
+   "percussions (plage",
+   "percussion (track"
+  ],
+  [
+   "Violons :",
+   "Violins:"
+  ],
+  [
+   "violoncelles :",
+   "cellos:"
+  ],
+  [
+   " à ",
+   " to "
+  ],
+  [
+   "Première édition en CD : ",
+   "First CD edition: "
+  ],
+  [
+   "Composition ",
+   "Composed by "
+  ],
+  [
+   ", sauf indication",
+   " unless noted"
+  ],
+  [
+   "prise de son",
+   "recording engineer"
+  ],
+  [
+   "prise",
+   "take"
+  ],
+  [
+   "Introduction par",
+   "Introduction by"
+  ],
+  [
+   "(crédité sous le nom de George Lane)",
+   "(credited as George Lane)"
+  ],
+  [
+   "saxophones soprano et baryton",
+   "soprano and baritone saxophones"
+  ],
+  [
+   "saxophones ténor",
+   "tenor saxophones"
+  ],
+  [
+   "saxophone ténor",
+   "tenor saxophone"
+  ],
+  [
+   "saxophone alto",
+   "alto saxophone"
+  ],
+  [
+   "saxophone soprano",
+   "soprano saxophone"
+  ],
+  [
+   "saxophone baryton",
+   "baritone saxophone"
+  ],
+  [
+   "trompettes",
+   "trumpets"
+  ],
+  [
+   "trompette",
+   "trumpet"
+  ],
+  [
+   "trombone contrebasse",
+   "bass trombone"
+  ],
+  [
+   "contrebasse",
+   "double bass"
+  ],
+  [
+   "batterie",
+   "drums"
+  ],
+  [
+   "flûte alto",
+   "alto flute"
+  ],
+  [
+   "flûte",
+   "flute"
+  ],
+  [
+   "harpe",
+   "harp"
+  ],
+  [
+   "cloches",
+   "bells"
+  ],
+  [
+   "gong, timbales",
+   "gong, timpani"
+  ],
+  [
+   "chant",
+   "vocals"
+  ],
+  [
+   "guitare classique",
+   "classical guitar"
+  ],
+  [
+   "percussions (présence incertaine)",
+   "percussion (presence uncertain)"
+  ],
+  [
+   "peut-être ",
+   "possibly "
+  ],
+  [
+   "orchestre à cordes",
+   "string orchestra"
+  ],
+  [
+   "orchestre",
+   "orchestra"
+  ],
+  [
+   "septette",
+   "septet"
+  ],
+  [
+   "cordes :",
+   "strings:"
+  ],
+  [
+   "cors :",
+   "French horns:"
+  ],
+  [
+   "(cor)",
+   "(French horn)"
+  ],
+  [
+   "direction",
+   "conductor"
+  ],
+  [
+   "photo de couverture",
+   "cover photo"
+  ],
+  [
+   "conception de la pochette",
+   "cover design"
+  ],
+  [
+   "illustration intérieure",
+   "inner illustration"
+  ],
+  [
+   "peinture de la pochette",
+   "cover painting"
+  ],
+  [
+   "violoncelle",
+   "cello"
+  ],
+  [
+   "photographies",
+   "photography"
+  ],
+  [
+   "photographie",
+   "photography"
+  ],
+  [
+   "mixage stéréo",
+   "stereo mix"
+  ],
+  [
+   "2 mai 1963 :",
+   "May 2, 1963:"
+  ],
+  [
+   "11 mars 1963 :",
+   "March 11, 1963:"
+  ],
+  [
+   "8 mars 1963 :",
+   "March 8, 1963:"
+  ],
+  [
+   "trumpets :",
+   "trumpets:"
+  ],
+  [
+   "tenor saxophones :",
+   "tenor saxophones:"
+  ],
+  [
+   "trombones :",
+   "trombones:"
+  ],
+  [
+   " ; ",
+   "; "
+  ],
+  [
+   "(plages ",
+   "(tracks "
+  ],
+  [
+   "(plage ",
+   "(track "
+  ],
+  [
+   "Plages ",
+   "Tracks "
+  ],
+  [
+   "sauf sur",
+   "except on"
+  ],
+  [
+   " sur ",
+   " on "
+  ],
+  [
+   " et ",
+   " and "
+  ],
+  [
+   "« Cannonball »",
+   "\"Cannonball\""
+  ],
+  [
+   "Face A",
+   "Side A"
+  ],
+  [
+   "Face B",
+   "Side B"
+  ],
+  [
+   "clarinette",
+   "clarinet"
+  ],
+  [
+   "orgue",
+   "organ"
+  ],
+  [
+   "guitare",
+   "guitar"
+  ],
+  [
+   "percussions",
+   "percussion"
+  ],
+  [
+   "arrangement ",
+   "arranged by "
+  ],
+  [
+   "traditionnel",
+   "traditional"
+  ],
+  [
+   "(sauf plage",
+   "(except track"
+  ],
+  [
+   "présence incertaine",
+   "presence uncertain"
+  ],
+  [
+   "Plage ",
+   "Track "
+  ],
+  [
+   "— violon",
+   "— violin"
+  ],
+  [
+   "(violon",
+   "(violin"
+  ],
+  [
+   " à ",
+   " to "
+  ]
+ ]
+}
